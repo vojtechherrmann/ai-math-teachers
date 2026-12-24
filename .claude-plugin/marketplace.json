@@ -1,0 +1,12 @@
+{
+  "name": "ai-math-teachers",
+  "description": "Skill pro Claude: příprava materiálů z matematiky pro střední školu.",
+  "owner": { "name": "Vojtěch Herrmann", "url": "https://vojtah.cz" },
+  "plugins": [
+    {
+      "name": "materialy-matematika",
+      "source": "./plugins/materialy-matematika",
+      "description": "Příprava hodin, pracovních listů a písemek z matematiky pro střední školu, v češtině."
+    }
+  ]
+}
