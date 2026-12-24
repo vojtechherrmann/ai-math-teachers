@@ -25,4 +25,4 @@ cp -R "$skill/scripts" "$tmp/scripts"; cd "$tmp/scripts"
 [ -n "${KATEX_JS:-}" ] || npm install --silent --no-save --no-package-lock katex
 "$py" ukazka/ulohy.py
 "$py" build.py --src ukazka --out ../out
-"$py" check.py ../out --shots ../shots --pages 08-pisemka.html=2
+"$py" check.py ../out --shots ../shots --pages 02-vyklad.html=2 --pages 08-pisemka.html=2 --pages 10-pracovni-list.html=1

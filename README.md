@@ -7,9 +7,9 @@ Skill pro Claude, který učitelům matematiky na střední škole připraví v�
 
 ## Instalace
 
-1. V Claude otevřete **Plugins** (někde se jmenuje **Customize**) → **Add** → **Add marketplace**.
-2. Vložte `https://github.com/vojtechherrmann/ai-math-teachers`.
-3. U pluginu **materialy-matematika** klikněte na **Add**.
+1. V Claude otevřete **Plugins** (někde se jmenuje **Customize**) → **Add** → **Add marketplace** → **Add from a repository**.
+2. Vložte `https://github.com/vojtechherrmann/ai-math-teachers` a klikněte na **Sync**.
+3. U pluginu **Materialy matematika** klikněte na **Add to this computer** (někde jen **Add**) a potvrďte **Continue**.
 4. V novém chatu napište: „Nastav si skill materialy-matematika pro mě.“
 
 V Claude Code: `claude plugin marketplace add vojtechherrmann/ai-math-teachers`

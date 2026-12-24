@@ -147,7 +147,7 @@ JS = r"""
 function css(v){return getComputedStyle(document.documentElement).getPropertyValue(v).trim();}
 function fmt(v,d){ if(!isFinite(v)) return "—";
   var r=Math.round(v*Math.pow(10,d))/Math.pow(10,d);
-  if(Math.abs(r)<1e-9) r=0; return r.toFixed(d).replace(/\.?0+$/,"").replace("-","−")||"0"; }
+  if(Math.abs(r)<1e-9) r=0; return r.toFixed(d).replace(/(\.\d*?)0+$/, "$1").replace(/\.$/, "").replace("-","−")||"0"; }
 
 window.parabola = function(id, cfg){
   var root=document.getElementById(id); if(!root) return;

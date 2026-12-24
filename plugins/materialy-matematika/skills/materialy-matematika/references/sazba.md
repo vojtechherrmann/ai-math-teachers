@@ -22,4 +22,4 @@ do LaTeXu. Před buildem: `grep -n ":\.[0-9]f" f*.py`, každý nález je podezř
 - Hotové třídy: `box key` / `warnb` / `trap` / `okb` / `tip`, `task` a `tno` pro úlohy, `steps` pro postup,
   `vysl` pro výsledek, `tw` kolem tabulky, `grid` a `card`, `pagebreak`, `noprint`.
 - Jen světlý režim. Všechno je uvnitř souboru, žádné CDN.
-- Graf s posuvníkem dej tam, kde pomůže (parametr), v čistém JavaScriptu.
+- Graf s posuvníkem dej tam, kde pomůže (parametr), v čistém JavaScriptu. Vzor je `scripts/ukazka/f01_motivace.py`.
