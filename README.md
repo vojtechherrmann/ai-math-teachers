@@ -5,6 +5,8 @@ Skill pro Claude, který učitelům matematiky na střední škole připraví v�
 
 **Návod s obrázky:** <https://vojtah.cz/ai-for-math-teachers/>
 
+Autoři: Iva a Vojta Herrmannovi
+
 ## Instalace
 
 1. V Claude otevřete **Plugins** (někde se jmenuje **Customize**) → **Add** → **Add marketplace** → **Add from a repository**.
